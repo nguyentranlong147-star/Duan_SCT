@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Exclude result files
+*_result.xlsx
+SCT_result.xlsx
